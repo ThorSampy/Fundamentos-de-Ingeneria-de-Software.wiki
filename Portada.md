@@ -1,4 +1,4 @@
-![logo](https://drive.google.com/file/d/1ofYQtRypv6S0DOH1j0z3YRsUQXFdb8uU/view?usp=sharing)
+![logo](![logo](https://drive.google.com/file/d/1ofYQtRypv6S0DOH1j0z3YRsUQXFdb8uU/view?usp=sharing) )
 
 INSTITUTO TECNOLÓGICO DE TLAXIACO
 
@@ -7,8 +7,6 @@ INGENIERÍA EN SISTEMAS COMPUTACIONALES
 FUNDAMENTOS DE INGENIERÍA DE SOFTWARE
 
 Nombre de Proyecto: Homework-Helper
-
-Trabajo: Practica del Diagrama de Clases
 
 Docente: José Alfredo Román Cruz
 
